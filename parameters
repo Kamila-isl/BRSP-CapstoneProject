@@ -1,0 +1,7 @@
+Date: Sun 09 Aug 2026 02:51:08 
+Ligand: CC(C)(/C=C/C1=C(C=CC2=C1OC(=O)C=C2)OC)O
+Method: Vina
+Target: 7awc_modified.pdb
+Sampling exhaustivity: 4
+Box size: 20 20 20
+Box center: 41.0 4.0 84.0
